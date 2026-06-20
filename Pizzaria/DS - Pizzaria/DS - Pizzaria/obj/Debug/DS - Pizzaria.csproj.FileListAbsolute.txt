@@ -1,0 +1,7 @@
+C:\Users\davis\OneDrive\Desktop\ETEC\DS - Desenvolvimento de Sistemas\Atividade Calixto\Pizzaria\DS - Pizzaria\DS - Pizzaria\bin\Debug\DS - Pizzaria.exe.config
+C:\Users\davis\OneDrive\Desktop\ETEC\DS - Desenvolvimento de Sistemas\Atividade Calixto\Pizzaria\DS - Pizzaria\DS - Pizzaria\bin\Debug\DS - Pizzaria.exe
+C:\Users\davis\OneDrive\Desktop\ETEC\DS - Desenvolvimento de Sistemas\Atividade Calixto\Pizzaria\DS - Pizzaria\DS - Pizzaria\bin\Debug\DS - Pizzaria.pdb
+C:\Users\davis\OneDrive\Desktop\ETEC\DS - Desenvolvimento de Sistemas\Atividade Calixto\Pizzaria\DS - Pizzaria\DS - Pizzaria\obj\Debug\DS - Pizzaria.csprojAssemblyReference.cache
+C:\Users\davis\OneDrive\Desktop\ETEC\DS - Desenvolvimento de Sistemas\Atividade Calixto\Pizzaria\DS - Pizzaria\DS - Pizzaria\obj\Debug\DS - Pizzaria.csproj.CoreCompileInputs.cache
+C:\Users\davis\OneDrive\Desktop\ETEC\DS - Desenvolvimento de Sistemas\Atividade Calixto\Pizzaria\DS - Pizzaria\DS - Pizzaria\obj\Debug\DS - Pizzaria.exe
+C:\Users\davis\OneDrive\Desktop\ETEC\DS - Desenvolvimento de Sistemas\Atividade Calixto\Pizzaria\DS - Pizzaria\DS - Pizzaria\obj\Debug\DS - Pizzaria.pdb
